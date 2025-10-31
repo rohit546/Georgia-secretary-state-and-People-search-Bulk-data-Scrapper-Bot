@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.log
+*.jsonl
+*.csv
+*.xlsx
+*.png
+*.html
+*.lock
+not found.json
+downloaded_files/
+sbrowser/
+sbase_cache/
+.ipynb_checkpoints/
+
+# Keep only essential files
+!bulk_search_registered_agents.py
+!georgia_biz_scraper.py
+!scrape_gsos_business_details.py
+!retry_failed_gsos.py
+
+# Keep input data structure but not actual data
+Leads data/
+!Leads data/tobacco_results_single_match.csv
+Leads data/*.jsonl
+Leads data/*.csv
+Leads data/*.xlsx
+Leads data/*.png
+
